@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_deep">#FF050302</color>
+    <color name="bg">#FF0A0604</color>
+    <color name="amber1">#FFD4A574</color>
+    <color name="amber2">#FF8A6038</color>
+    <color name="amber_dim">#FF5A3A20</color>
+    <color name="text_main">#FFB8A085</color>
+    <color name="text_dim">#FF7A6850</color>
+</resources>
